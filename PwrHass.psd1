@@ -42,8 +42,9 @@ FileList = 'CHANGELOG.md', 'README.md', 'PwrHass.format.ps1xml'
 PrivateData = @{
     PSData = @{
         Tags = 'home-assistant','hass','homeautomation','rest','iot'
-        ProjectUri = "$env:PWRHASS_PROJECT_URI"
-        ReleaseNotes = "See full history: $env:PWRHASS_PROJECT_URI/blob/main/CHANGELOG.md"
+        ProjectUri = 'https://github.com/shoji-labs/PwrHass'
+        LicenseUri = 'https://github.com/shoji-labs/PwrHass/blob/main/LICENSE'
+        ReleaseNotes = 'See full history: https://github.com/shoji-labs/PwrHass/blob/main/CHANGELOG.md'
     }
 }
 
