@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.6.0](https://github.com/shoji-labs/PwrHass/compare/v0.5.1...v0.6.0) (2026-12-20)
+
+
+### Features
+
+* PwrHass under Shoji Labs ([dc3ba80](https://github.com/shoji-labs/PwrHass/commit/dc3ba80095e3a24bbb765c8497069236705345fd))
+
+
+### Bug Fixes
+
+* open each command's docs page from Get-Help -Online ([#3](https://github.com/shoji-labs/PwrHass/issues/3)) ([9150794](https://github.com/shoji-labs/PwrHass/commit/9150794b42cc955ece90e15a102e6657f96fe4b3))
+* the Gallery page links to the PwrHass repository ([#2](https://github.com/shoji-labs/PwrHass/issues/2)) ([5d4df14](https://github.com/shoji-labs/PwrHass/commit/5d4df1435e6ed03f065409fe90972debe41f36a3))
+
 ## [0.5.0](https://github.com/shoji-labs/PwrHass/compare/v0.4.0...v0.5.0) (2026-04-26)
 
 
