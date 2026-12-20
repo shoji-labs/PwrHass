@@ -16,8 +16,11 @@ function Get-HAState {
 
     .EXAMPLE
     'cover.kitchen_vent','cover.den_vent' | Get-HAState | Select entity_id, state
+
+    .LINK
+    https://shoji-labs.github.io/docs/pwrhass/get-hastate
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrhass/get-hastate')]
     param(
         [Parameter(ValueFromPipeline, Position = 0)]
         [string[]]$EntityId

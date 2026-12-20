@@ -46,8 +46,11 @@ function Invoke-HAService {
     # Force a Z-Wave node to push fresh values to HA
     Invoke-HAService -EntityId sensor.east_bedroom_sensor_air_temperature `
                      -Domain zwave_js -Service refresh_value
+
+    .LINK
+    https://shoji-labs.github.io/docs/pwrhass/invoke-haservice
     #>
-    [CmdletBinding(SupportsShouldProcess, ConfirmImpact = 'Low')]
+    [CmdletBinding(SupportsShouldProcess, ConfirmImpact = 'Low', HelpUri = 'https://shoji-labs.github.io/docs/pwrhass/invoke-haservice')]
     param(
         [Parameter(Mandatory, Position = 0)]
         [ValidatePattern('^[a-z_]+\.[a-z0-9_]+$')]

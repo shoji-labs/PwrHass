@@ -85,8 +85,11 @@ function Get-HALegacyZWaveRouter {
 
     .EXAMPLE
     Get-HALegacyZWaveRouter | Group-Object Priority | Format-Table Count, Name -AutoSize
+
+    .LINK
+    https://shoji-labs.github.io/docs/pwrhass/get-halegacyzwaverouter
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrhass/get-halegacyzwaverouter')]
     [OutputType('PwrHass.LegacyZWaveRouter')]
     param(
         [bool]$IncludeWatchlist = $true,

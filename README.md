@@ -5,6 +5,8 @@ One-time `Connect-HomeAssistant` persists the base URL and long-lived
 access token under `~/.pwrhass`; subsequent service calls and state queries
 read it implicitly.
 
+**Documentation:** [shoji-labs.github.io/docs/pwrhass](https://shoji-labs.github.io/docs/pwrhass/). `Get-Help <command> -Online` opens a command's page.
+
 ## Install
 
 ```powershell
