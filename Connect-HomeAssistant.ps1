@@ -24,8 +24,11 @@ function Connect-HomeAssistant {
     .EXAMPLE
     Connect-HomeAssistant -BaseUrl 'http://homeassistant.local:8123' `
                           -Token (Get-OnePassSecret 'op://<vault>/<item>/credential')
+
+    .LINK
+    https://shoji-labs.github.io/docs/pwrhass/connect-homeassistant
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrhass/connect-homeassistant')]
     param(
         [Parameter(Mandatory)]
         [ValidateNotNullOrEmpty()]

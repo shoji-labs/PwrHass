@@ -6,8 +6,11 @@ function Get-HAConfig {
     .DESCRIPTION
     Returns a PSCustomObject with BaseUrl, Token, and SkipCertificateCheck.
     Throws if Connect-HomeAssistant has not been run yet.
+
+    .LINK
+    https://shoji-labs.github.io/docs/pwrhass/get-haconfig
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrhass/get-haconfig')]
     param()
 
     $path = Join-Path $HOME '.pwrhass' 'config.json'

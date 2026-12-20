@@ -41,8 +41,11 @@ function Get-HAZWaveNode {
     .EXAMPLE
     # Filter to mains-powered candidates by inferring from model name
     Get-HAZWaveNode | Where Model -match 'ZW(10|30|40)\d{2}|WD500Z'
+
+    .LINK
+    https://shoji-labs.github.io/docs/pwrhass/get-hazwavenode
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrhass/get-hazwavenode')]
     [OutputType('PwrHass.ZWaveNode')]
     param(
         [switch]$IncludeController

@@ -71,8 +71,11 @@ function Get-HAEntityCorrelation {
     $pred = @{ 'climate.thermostat' = { $_.attributes.hvac_action -eq 'cooling' } }
     Get-HAEntityCorrelation -Numeric sensor.heat_pump_power `
         -Indicator climate.thermostat -Predicate $pred
+
+    .LINK
+    https://shoji-labs.github.io/docs/pwrhass/get-haentitycorrelation
     #>
-    [CmdletBinding(DefaultParameterSetName = 'Hours')]
+    [CmdletBinding(DefaultParameterSetName = 'Hours', HelpUri = 'https://shoji-labs.github.io/docs/pwrhass/get-haentitycorrelation')]
     [OutputType('PwrHass.EntityCorrelationBucket')]
     param(
         [Parameter(Mandatory, Position = 0)]

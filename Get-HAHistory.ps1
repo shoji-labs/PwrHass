@@ -45,8 +45,11 @@ function Get-HAHistory {
 
     .EXAMPLE
     Get-HAHistory sensor.foo -StartTime (Get-Date).AddDays(-7) -EndTime (Get-Date).AddDays(-6)
+
+    .LINK
+    https://shoji-labs.github.io/docs/pwrhass/get-hahistory
     #>
-    [CmdletBinding(DefaultParameterSetName = 'Hours')]
+    [CmdletBinding(DefaultParameterSetName = 'Hours', HelpUri = 'https://shoji-labs.github.io/docs/pwrhass/get-hahistory')]
     param(
         [Parameter(Mandatory, Position = 0, ValueFromPipeline)]
         [string[]]$EntityId,

@@ -29,9 +29,12 @@ function Restart-HAIntegration {
     .EXAMPLE
     # Reload by entry UUID
     Restart-HAIntegration -EntryId 8955375327824e14ba89e4b29cc3ec9a
+
+    .LINK
+    https://shoji-labs.github.io/docs/pwrhass/restart-haintegration
     #>
     [CmdletBinding(SupportsShouldProcess, ConfirmImpact = 'High',
-                   DefaultParameterSetName = 'ByEntity')]
+                   DefaultParameterSetName = 'ByEntity', HelpUri = 'https://shoji-labs.github.io/docs/pwrhass/restart-haintegration')]
     param(
         [Parameter(Mandatory, ParameterSetName = 'ByEntity', Position = 0)]
         [ValidatePattern('^[a-z_]+\.[a-z0-9_]+$')]
